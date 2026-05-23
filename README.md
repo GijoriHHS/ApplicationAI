@@ -1,6 +1,6 @@
 # ChatAI - JavaFX Application
 
-A JavaFX-based desktop application developed as a school project, featuring a modern chat interface with user authentication and AI integration capabilities.
+A JavaFX-based desktop application, featuring a modern chat interface with user authentication and AI integration capabilities.
 
 ## Screenshots
 
